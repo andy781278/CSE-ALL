@@ -133,3 +133,100 @@ Friday
 	- we double each time, and this will cover all grounds, 2^n
 	- if i is up, return the list we have made l as a sublist so the total can add it all tgt into a big list
 
+
+Data structures
+
+- [x] 20 Valid Parentheses
+	  - Use a stack, when seeing beginning, append, when seeing ending, you check if stack is empty or top is not the corresponding pair, if that's so, then return False
+	  - the pair list just has the ending : beginning
+	  - if everything computes with empty stack at the end then return True, else false
+- [ ] 739 Daily Temperatures
+  - 
+- [ ] 215 Kth Largest Element in an Array
+  - 
+- [ ] 347 Top K Frequent Elements
+  - 
+- [ ] 23 Merge k Sorted Lists
+  - 
+- [ ] 295 Find Median from Data Stream
+  - 
+- [ ] 208 Implement Trie
+  - 
+- [ ] 212 Word Search II
+  - 
+- [ ] 547 Number of Provinces
+  - 
+- [ ] 684 Redundant Connection
+  - 
+
+Linked lists and pointers
+
+- [ ] 141 Linked List Cycle
+  - 
+- [ ] 876 Middle of the Linked List
+  - 
+- [ ] 21 Merge Two Sorted Lists
+  - 
+- [ ] 206 Reverse Linked List (O(1) space)
+  - 
+- [ ] 19 Remove Nth Node From End of List (two pointers)
+  - 
+
+Binary search and greedy
+
+- [ ] 33 Search in Rotated Sorted Array
+  - 
+- [ ] 875 Koko Eating Bananas
+  - 
+- [ ] 55 Jump Game
+  - 
+- [ ] 435 Non-overlapping Intervals
+  - 
+
+Trees and graphs
+
+- [ ] 98 Validate Binary Search Tree
+  - 
+- [ ] 235 Lowest Common Ancestor of a BST
+  - 
+- [ ] 230 Kth Smallest Element in a BST
+  - 
+- [ ] 743 Network Delay Time
+  - 
+
+Dynamic programming
+
+- [ ] 198 House Robber
+  - 
+- [ ] 62 Unique Paths
+  - 
+- [ ] 1143 Longest Common Subsequence
+  - 
+- [ ] 72 Edit Distance
+  - 
+- [ ] 416 Partition Equal Subset Sum
+  - 
+- [ ] 300 Longest Increasing Subsequence
+  - 
+
+Backtracking
+
+- [ ] 46 Permutations
+  - 
+- [ ] 39 Combination Sum
+  - 
+- [ ] 79 Word Search
+  - 
+
+Other
+
+- [ ] 136 Single Number
+  - 
+- [ ] 912 Sort an Array (merge sort)
+  - 
+- [ ] 175 Combine Two Tables (SQL)
+  - 
+- [ ] 183 Customers Who Never Order (SQL)
+  - 
+- [ ] 184 Department Highest Salary (SQL)
+  -
