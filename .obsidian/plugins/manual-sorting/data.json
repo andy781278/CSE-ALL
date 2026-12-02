@@ -835,6 +835,8 @@
     },
     "CSE 120": {
       "children": [
+        "CSE 120/File Systems.md",
+        "CSE 120/Disk.md",
         "CSE 120/Virtual Memory",
         "CSE 120/Deadlock.md",
         "CSE 120/Scheduling.md",
@@ -848,6 +850,10 @@
     },
     "CSE 120/Pics": {
       "children": [
+        "CSE 120/Pics/Pasted image 20261201182626.png",
+        "CSE 120/Pics/Pasted image 20261201182311.png",
+        "CSE 120/Pics/Pasted image 20261201182058.png",
+        "CSE 120/Pics/Pasted image 20261201163313.png",
         "CSE 120/Pics/Pasted image 20261111164423.png",
         "CSE 120/Pics/Pasted image 20261111001834.png",
         "CSE 120/Pics/Pasted image 20261111163957.png",

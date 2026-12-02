@@ -1,10 +1,12 @@
 - [ ] CSE 120
 	- [ ] Lecture 4
-	- [ ] Project
-	- [ ] HW
+	- [ ] Project Fri
+	- [ ] HW Wed
+	- [ ] Finals
 - [ ] CSE 167
-	- [x] Lecture 0
-	- [ ] HW Today
+	- [ ] interview
+	- [ ] Project
 - [ ] CSE 110
-	- [x] Lecture 0
-	- [ ] Sprint 3 Today (PR)
+	- [ ] record
+	- [ ] presentation
+	- [ ] Finals
