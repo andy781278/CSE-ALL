@@ -1,8 +1,3 @@
-- [ ] IBM Nov 28th
-	- [ ] 1
-	- [ ] 2
-- [ ] Epic Dec 2nd Wed 12PM
-
 
 - [x] Two sum
 	- One pass

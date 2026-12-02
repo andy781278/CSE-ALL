@@ -1,12 +1,20 @@
 - [ ] CSE 120
-	- [ ] Lecture 4
+	- [ ] Lecture 3
 	- [ ] Project Fri
 	- [ ] HW Wed
-	- [ ] Finals
+	- [ ] Finals Next Tues 8 AM
 - [ ] CSE 167
 	- [ ] interview
-	- [ ] Project
+	- [ ] Project Next Thurs Warren 2001
 - [ ] CSE 110
-	- [ ] record
-	- [ ] presentation
-	- [ ] Finals
+	- [ ] record Fri
+	- [ ] presentation Fri
+	- [ ] Finals Next Tues  3 PM Catalyst 125
+
+- [ ] IBM
+	- [ ] Skill Assessment
+- [ ] Epic
+	- [ ] Role Introduction Dec 2nd Wed 12PM
+	- [ ] Skill Assessment
+- [ ] Riot Games
+	- [ ] Anything
