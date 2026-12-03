@@ -22,8 +22,8 @@
 
 Today To Do
 - [x] Epic Systems Role Introduction 10 AM
-- [ ] CSE 167 interview 3:10 PM
-- [ ] CSE 110 Class 4 PM
+- [x] CSE 167 interview 3:10 PM
+- [x] CSE 110 Class 4 PM
 - [ ] CSE 110 demo recording meeting Night
 - [ ] CSE 120 HW 11:59 PM
 - [ ] CSE 120 Project Start
