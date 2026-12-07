@@ -27,7 +27,7 @@ Example:
 ### Page Table Entries (PTE)
 ![[Pasted image 20261110230858.png]]
 Modify bit says whether or not the page has been written
-Reference bit says whether the page has bee naccessed
+Reference bit says whether the page has been accessed
 Valid bit says whether or not the PTE can be used
 Protection bits says what operations are allowed on the page (read, write, execute)
 - PTE for page 0 is no-read, no-write, and no-execute
@@ -39,10 +39,10 @@ PFN determines physical pages
 	- memory comes from a list of fixed-sized chunks
 	- allocating a page is just removing from the list
 	- external fragmentations not a problem
-- Easy to swap out chunks of aprogram
+- Easy to swap out chunks of a program
 	- All chunks same size
 	- use valid bit to detect references to swapped pages
-	- pagers are convinent multiple of the disk block size
+	- pagers are convenient multiple of the disk block size
 
 ##### Limitations
 - Can still have internal fragmentation when processes don't use memory in multiples of a page
@@ -51,7 +51,7 @@ PFN determines physical pages
 
 ### Memory requires to hold page table can be very massive
 - only need to map the portion of the address space actually being used (a fraction of the entire addr space)
-- Can dynamically extend page table, does not work if addr space is sparce (internal fragmentation)
+- Can dynamically extend page table, does not work if addr space is sparse (internal fragmentation)
 - use two-level page tables
 
 ### Two-Level Page Tables

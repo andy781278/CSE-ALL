@@ -46,7 +46,8 @@ No internal fragmentation: allocate just enough for process
 Problems
 - External fragmentation: process creation and termination produces empty holes scattered throughout memory
 
-![[Paging]]
+# [[Paging]]
+blah blah blah
 # Segmentation
 Partitions memory into logically related data units. Regular partitions like Code, Stack, Heap, Static Data, are all separate segments
 - module, procedure, stack ,data, file, etc
