@@ -26,9 +26,9 @@ Saturday
 	- [x] Practice Test
 - [ ] Epic Assessment
 Sunday
-- [ ] CSE 120 Finals Study
-	- [ ] Cheat Sheet
-	- [ ] Practice Test
+- [x] CSE 120 Finals Study
+	- [x] Cheat Sheet
+	- [x] Practice Test
 Monday
 - [ ] CSE 167 Project Finish
 Tuesday
